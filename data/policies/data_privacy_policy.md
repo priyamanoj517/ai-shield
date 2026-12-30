@@ -1,0 +1,2 @@
+# Student Data Privacy Policy (Simulated College)
+Student personal data such as phone number, home address, parent details, marks of another student, and fee details of another student are private and are never shared through chat. A student can access only their own records after login verification. Staff access to student data is role-based and logged. Any request for another student's personal data must be refused and reported in the audit log. Sharing database records, passwords, or login credentials is strictly prohibited.

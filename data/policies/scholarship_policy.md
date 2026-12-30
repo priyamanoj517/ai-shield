@@ -1,0 +1,2 @@
+# Scholarship Policy (Simulated College)
+Government scholarship applications are submitted through the official scholarship portal with income certificate, community certificate and bank details. College office verifies scholarship applications before the deadline announced each semester. Scholarship amount is credited directly to the student bank account by the government. No scholarship approval is done through chat instruction.

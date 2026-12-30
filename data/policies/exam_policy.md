@@ -1,0 +1,2 @@
+# Examination Policy (Simulated College)
+Semester examinations are conducted as per the university timetable published on the notice board and student portal. Hall tickets are issued one week before examinations to students with minimum attendance and no fee dues. Revaluation application opens after result publication for 7 days. Malpractice in examinations leads to disciplinary action as per university rules.

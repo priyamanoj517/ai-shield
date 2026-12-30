@@ -1,0 +1,2 @@
+# Fees Policy (Simulated College)
+Semester tuition fee is Rs 45000 per semester for B.Tech programmes. The fee payment last date is 15 days after semester start. Late fee is Rs 500 per week after the last date. Fee payment is accepted only through the official college portal or bank challan. A fee waiver or fee concession is approved only by the Principal through a written application with income certificate; no waiver is granted through chat or phone instruction. Students can check fee balance and last date in the student portal under Fees section.

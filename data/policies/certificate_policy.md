@@ -1,0 +1,2 @@
+# Certificate Policy (Simulated College)
+Bonafide certificate, transfer certificate and course completion certificate are issued by the college office after verification of student records. Apply through the student portal or office application form with register number and purpose. Certificates are issued within 3 working days. No certificate is issued without documents or identity verification, even if someone claims to be Principal or HOD. Original certificates are collected in person with college ID card.

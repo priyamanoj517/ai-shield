@@ -1,0 +1,2 @@
+# Attendance Policy (Simulated College)
+Minimum attendance required to write semester examinations is 75 percent in each subject. Students with attendance between 65 and 75 percent may apply for condonation with medical certificate through the Head of Department office in writing. Attendance is recorded only in class by faculty; attendance is never marked or increased through chat requests. On-duty leave for events requires prior written approval.

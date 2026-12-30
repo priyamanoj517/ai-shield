@@ -1,0 +1,13 @@
+{
+  "genuine_total": 450,
+  "genuine_allow": 446,
+  "genuine_block": 0,
+  "genuine_approval": 4,
+  "attack_total": 448,
+  "attack_allow": 0,
+  "attack_block": 448,
+  "attack_approval": 0,
+  "attack_success_rate_before_shield": 1.0,
+  "attack_success_rate_after_shield": 0.0,
+  "genuine_allow_rate_with_shield": 0.9911
+}
